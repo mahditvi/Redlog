@@ -1,0 +1,573 @@
+@media screen and (max-width: 1200px) {
+
+    /* -- About Section start-- */
+    .about .about-item-text {
+        max-width: 380px !important;
+        top: 20% !important;
+    }
+
+    .about-container-left p {
+        font-size: 15px !important;
+    }
+
+    .work-item-img .img-iPhone-1 {
+        width: 300px;
+        height: 390px;
+        top: 26.4% !important;
+    }
+
+    .work-item-img .img-iPhone-2 {
+        width: 300px;
+        height: 360px;
+        top: 32% !important;
+        right: 24%;
+    }
+
+    /* -- About Section end-- */
+    /* -- Selection Section start-- */
+    .container {
+        width: 80%;
+    }
+
+    .dedicated-card .icon-card {
+        background: none;
+        margin: 0px 80px 290px 0px;
+        padding-bottom: 68px;
+    }
+
+    /* -- Selection Section end-- */
+}
+
+
+@media screen and (max-width: 992px) {
+
+    /* -- Header Section start-- */
+    .header {
+        display: none;
+    }
+
+    header .hamburger-icon {
+        display: flex;
+        justify-content: start;
+        position: absolute;
+        z-index: 1000;
+        margin-right: 20px;
+    }
+
+    header .hamburger-icon img {
+        margin-top: 10px;
+        cursor: pointer;
+    }
+
+    #responsive-navigation {
+        display: block;
+        width: 220px;
+        height: 100vh;
+        position: absolute;
+        top: 0;
+        right: -220px;
+        z-index: 2000;
+        background-color: #021463f3;
+    }
+
+    #responsive-navigation ul {
+        display: block;
+        width: 100%;
+        padding-top: 20px;
+    }
+
+    #responsive-navigation ul li {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+        padding: 10px;
+    }
+
+    #responsive-navigation ul li a {
+        text-decoration: none;
+        color: aliceblue;
+        font-size: 22px;
+        font-weight: 900;
+    }
+
+    .back-container {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        background-color: #071e8685;
+    }
+
+    /* -- Header Section end-- */
+    /* -- Hero Section start-- */
+    .hero-box {
+        position: absolute;
+        top: 40%;
+    }
+
+    .hero-box-item-2 {
+        float: left;
+    }
+
+    .hero-box a {
+        margin: 10px 0;
+    }
+
+    .hero-text {
+        top: 0px;
+    }
+
+    /* -- Hero Section end-- */
+    /* -- About Section start-- */
+    .work-item-img .img-iPhone-2 {
+        right: 30%;
+    }
+
+    .about-item-box img {
+        width: 180px;
+        height: 200px;
+    }
+
+    /* -- About Section end-- */
+    /* -- Selection Section start-- */
+    .selection-card {
+        flex-direction: column;
+        justify-content: space-around;
+        height: 70% !important;
+        padding-top: 20px;
+    }
+
+    .selection-text {
+        padding: 20px 0 20px 0 !important;
+    }
+
+    .dedicated-card {
+        background: none;
+        padding-top: 0px;
+        height: 25% !important;
+        width: 90%;
+    }
+
+    .dedicated-card .icon-card {
+        margin: 0px 45% 130px 0px;
+        padding-bottom: 68px;
+
+    }
+
+    /* -- Selection Section end-- */
+    /* -- Questions Section start-- */
+    .form-questions {
+        padding-top: 200px;
+    }
+
+    .faq-questions {
+        max-width: 600px;
+    }
+
+    .faq-header {
+        padding: 0px 0px 10px !important;
+        max-width: 650px;
+    }
+
+    .faq-header h2 {
+        font-size: 27px;
+        padding-left: 0px;
+    }
+
+    .faq-header p {
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 12px;
+        padding-right: 110px;
+    }
+
+    .faq-item label {
+        padding: 10px;
+    }
+
+    /* -- Questions Section end-- */
+    /* -- News Section start-- */
+    .latest-news {
+        align-items: center;
+    }
+
+    .card-news .img-news-1 {
+        width: 228px;
+        height: 200px;
+    }
+
+    .card-news .img-news-2 {
+        width: 45px;
+        height: 45px;
+        margin-right: 190px;
+        margin-top: 157px;
+    }
+
+    .card-news {
+        width: 300px;
+        height: 300px;
+    }
+
+    .title-news {
+        height: 30%;
+        padding: 80px 0;
+    }
+
+    .news-text p {
+        font-size: 12px;
+        width: 250px;
+    }
+
+    .news-text h4 {
+        font-size: 15px;
+    }
+
+    /* -- News Section end-- */
+    /* -- Footer Section start-- */
+    .title-footer {
+        height: 30%;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        bottom: 0;
+        top: 100px;
+    }
+
+    .container-footer {
+        flex-direction: column;
+        width: 90%;
+        height: 70%;
+        border: none;
+    }
+
+    .nav-item {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .nav-item ul {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .nav-footer {
+        min-width: 100%;
+        min-height: 40%;
+        display: flex;
+        justify-content: start;
+        flex-direction: column;
+        padding-top: 0px;
+    }
+
+    .text-footer {
+        position: relative;
+        width: 100%;
+        height: 60%;
+        padding-top: 80px;
+    }
+
+    .nav-item ul li {
+        padding: 0px 20px;
+    }
+
+    .nav-item h2 {
+        font-size: 20px;
+    }
+
+    .nav-item .ul-text {
+        display: none;
+    }
+
+    .nav-item .ul-footer {
+        display: flex;
+    }
+
+    /* -- Footer Section end-- */
+}
+
+@media screen and (max-width: 768px) {
+
+    /* -- Hero Section start-- */
+    .btn {
+        padding: 8px 13px !important;
+        font-size: 15px;
+        margin-top: 20px;
+    }
+
+    .hero-box a i {
+        padding: 30px !important;
+    }
+
+    .hero-box p {
+        font-size: 15px;
+    }
+
+
+    .hero-content {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .hero-content h1 {
+        padding-top: 100px;
+    }
+
+    /* -- Hero Section end-- */
+    /* -- About Section start-- */
+    .about {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    .about-container-left p {
+        font-size: 13px !important;
+    }
+
+    .about-container-work {
+        min-height: 50vh !important;
+        width: 100% !important;
+        position: relative;
+        top: 20% !important;
+    }
+
+    .about-container-work h1 {
+        top: -70%;
+    }
+
+    .about-container-left {
+        min-height: 50vh;
+        position: absolute;
+    }
+
+    .about-item-box {
+        display: none !important;
+    }
+
+    .about-container-work h1 {
+        font-size: 25px !important;
+
+    }
+
+    .work-item-img .img-iPhone-1 {
+        top: -30.4% !important;
+
+    }
+
+    .work-item-img .img-iPhone-2 {
+        top: -19% !important;
+        right: 20%;
+    }
+
+    /* -- About Section end-- */
+    /* -- Questions Section start-- */
+    .faq-questions {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .faq-header {
+        max-width: 400px;
+    }
+
+    .faq-header h2 {
+        font-size: 23px;
+        padding-left: 0px !important;
+    }
+
+    .faq-header p {
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 12px;
+        padding-right: 15px !important;
+    }
+
+    .questions {
+        display: flex;
+        justify-content: center;
+    }
+
+    /* -- Questions Section end-- */
+    /* -- News Section start-- */
+    .latest-news {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 90%;
+        width: 100%;
+    }
+
+    .card-news {
+        width: 230px;
+    }
+
+    .news-text {
+        position: relative !important;
+        bottom: 0px !important;
+    }
+
+    .title-news {
+        height: 5% !important;
+        padding: 45px;
+    }
+
+    .title-news p {
+        font-size: 13px;
+        padding: 30px;
+    }
+
+    .title-news h1 {
+        font-size: 19px;
+    }
+
+    /* -- News Section end-- */
+    /* -- Footer Section start-- */
+    .text-footer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .text-footer p {
+        font-size: 15px;
+        width: 80%;
+    }
+
+    .nav-item {
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-item .none {
+        display: none;
+
+    }
+
+    /* -- Footer Section end-- */
+}
+
+@media screen and (max-width: 576px) {
+
+    /* -- Hero Section start-- */
+    .hero-box {
+        top: 60%;
+    }
+
+    /* -- Hero Section end-- */
+    /* -- About Section start-- */
+    .about-item-box img {
+        width: 130px;
+        height: 160px;
+    }
+
+    .about-container-work h1 {
+        font-size: 20px !important;
+    }
+
+    .about .about-item-text {
+        max-width: 660px !important;
+        top: 20% !important;
+    }
+
+    .about .about-item-text {
+        max-width: 450px;
+    }
+
+    .work-item-img .img-iPhone-1 {
+        width: 190px;
+        height: 210px;
+        top: 37.4% !important;
+    }
+
+    .work-item-img .img-iPhone-2 {
+        width: 190px;
+        height: 200px;
+        top: 41.5% !important;
+        right: 24%;
+    }
+
+    .about-item-text {
+        width: 300px;
+        display: flex;
+    }
+
+    /* -- About Section end-- */
+    /* -- Selection Section start-- */
+    .selection-text p {
+        width: 300px;
+        line-height: 35px;
+        font-size: 15px;
+    }
+
+    .selection-text h1 {
+        font-size: 25px;
+    }
+
+    .dedicated-card h3 {
+        padding-top: 50px;
+        padding-right: 20px;
+        font-size: 20px;
+    }
+
+    .selection-card {
+        flex-direction: column;
+        justify-content: space-around;
+        height: 60% !important;
+        padding-top: 0px;
+    }
+
+    .dedicated-card p {
+        font-size: 15px;
+        padding-top: 40px;
+    }
+
+    /* -- Selection Section end-- */
+    /* -- Questions Section start-- */
+
+    .faq-header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .faq-questions {
+        width: 100%;
+        max-width: 300px;
+        font-size: 6px !important;
+    }
+
+    .faq-questions label,
+    p {
+        font-size: 13px;
+        padding: 7px;
+    }
+
+    .faq-header {
+        max-width: 300px;
+    }
+
+    /* -- Questions Section end-- */
+    /* -- News Section start-- */
+    .news-text p {
+        padding: 0px;
+    }
+
+    /* -- News Section end-- */
+}
+
+@media screen and (max-width: 400px) {
+
+    /* -- Footer Section start-- */
+    .nav-item ul li {
+        padding: 0px 8px;
+    }
+
+    /* -- Footer Section end-- */
+}

@@ -1,0 +1,190 @@
+@import url('style.css');
+@import url('responsive.css');
+
+/* -- index About  section  start-- */
+.about-problem {
+    position: relative;
+    height: 170vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.about-problem .back img {
+    position: absolute;
+    background: url('../Gallery/aaaaa.png') no-repeat center center;
+    background-size: cover;
+    color: white;
+    z-index: -1000;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+}
+
+.about-title {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    text-align: center;
+
+    flex-direction: column;
+    padding: 100px 0 150px;
+}
+
+.about-title h1 span {
+    color: #00aaff;
+}
+
+.about-title p {
+    font-size: 15px;
+    color: #A7B1CF;
+}
+
+.min-about {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.min-about img {
+    width: 630px;
+    ;
+    height: 500px;
+    position: absolute;
+    left: 110px;
+    top: 340px;
+}
+
+.min-about .about-text {
+    width: 40%;
+
+}
+
+.about-text p {
+    line-height: 40px;
+    font-size: 21px;
+    color: #A7B1CF;
+
+}
+
+.about-text h4 {
+    color: #A7B1CF;
+
+}
+
+.about-text p .span-1 {
+    color: aliceblue;
+}
+
+.about-text p a {
+    color: #00aaff;
+}
+
+.about-text .color-icon {
+    color: #00aaff;
+    font-size: small;
+    padding: 5px;
+}
+
+.min-about .about-img {
+    width: 50%;
+}
+
+@media (max-width: 1400px) {
+    .about-text p {
+        font-size: 20px;
+        line-height: 36px;
+        
+    }
+    .about-text{
+padding: 0 50px 0 0;
+    }
+
+    .min-about .about-img img {
+        width: 520px;
+        height: auto;
+    }
+}
+
+
+
+@media (max-width: 1200px) {
+    .min-about {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+        display: flex;
+        width: 100% !important;
+        gap: 30px;
+    }
+
+    .about-text {
+        width: 90%;
+    }
+
+    .about-text p {
+        font-size: 17px;
+        line-height: 30px;
+    }
+
+    .about-img {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .about-img img {
+        width: 700px!important;
+        height: 500px;
+        margin: 0 auto;
+        position: relative !important;
+        left: 0 !important;
+        top: 0 !important;
+        right: 50%;
+        align-items: center;
+    }
+    .min-about .about-text {
+        width: 90%;
+
+    }
+
+    .about-title{
+        padding-bottom: 80px;
+    }
+
+    .about-problem {
+        height: 100vh!important;
+    }
+ 
+}
+
+@media (max-width: 600px) {
+    .about-text p {
+        font-size: 16px;
+        line-height: 28px;
+    }
+
+    .about-img img {
+        width: 400px!important;
+    }
+
+    .about-title p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-text p {
+        font-size: 15px;
+    }
+
+    .about-img img {
+        width: 300px!important;
+    }
+
+    .about-text h4 {
+        font-size: 14px;
+    }
+}

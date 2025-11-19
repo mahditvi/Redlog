@@ -1,0 +1,334 @@
+   @import url('style.css');
+
+/* -- List Price Section start-- */
+   .list-price {
+       padding: 100px 0;
+       position: relative;
+       width: 100%;
+       border-radius: 5px;
+       justify-content: center;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+   }
+
+   .price-list {
+       display: flex;
+       text-align: center;
+       justify-content: start;
+       align-items: center;
+       flex-direction: column;
+       width: 100%;
+       padding-bottom: 30px;
+   }
+
+   input {
+       background: #0C1753;
+       padding: 5px;
+       border: 1px solid steelblue;
+       border-radius: 3px;
+   }
+
+   input::placeholder {
+       text-align: center;
+       font-family: 'Poppins', sans-serif;
+       color: #A7B1CF;
+   }
+
+   .container-list {
+       border-radius: 5px;
+       background: #1E296F;
+       padding: 15px;
+       position: relative;
+   }
+
+   .title-list {
+       width: 100%;
+       display: flex;
+       justify-content: space-between;
+       text-align: center;
+       margin-bottom: 15px;
+   }
+
+   .duration {
+       width: 40%;
+       margin: 0 auto;
+       display: flex;
+       align-items: flex-end;
+   }
+
+   .base {
+       border-right: 1px dashed slategray;
+       width: 20%;
+       font-size: 14px;
+       color: #A7B1CF;
+
+   }
+
+   .display-row {
+       display: flex;
+       text-align: center;
+       justify-content: center;
+   }
+
+   .text-bold {
+       font-size: 20px;
+       font-family: 800;
+       color: #fff;
+   }
+
+   .display-row p {
+       padding: 10px 10px 0px 0px;
+   }
+
+   .btn-size {
+       font-family: 'Poppins', sans-serif;
+       border: 1px solid #46539F;
+       padding: 5px;
+       width: 95%;
+       border-radius: 2px;
+       background: inherit;
+       color: #fff;
+       transition: all 0.5s;
+       cursor: pointer;
+   }
+
+   .btn-size:hover {
+       background-color: #FF6600;
+       color: #fff;
+       border: 1px solid #2e3fa0;
+
+   }
+
+
+   /* duration input */
+
+   .switch {
+       position: relative;
+       display: inline-flex;
+       align-items: center;
+       gap: 10px;
+       font-family: sans-serif;
+       text-align: center;
+   }
+
+   .switch input {
+       display: none;
+   }
+
+   .label-text {
+       color: #fff;
+       font-size: 16px;
+       padding: 9px;
+   }
+
+   .slider {
+       width: 45px;
+       height: 22px;
+       background: linear-gradient(90deg, #00b7ff, #1e90ff);
+       border-radius: 20px;
+       position: relative;
+       box-shadow: 0 0 10px rgba(30, 144, 255, 0.5);
+       cursor: pointer;
+       transition: 0.3s;
+   }
+
+   .slider::before {
+       content: "";
+       position: absolute;
+       top: 3px;
+       left: 3px;
+       width: 16px;
+       height: 16px;
+       background: radial-gradient(circle, #ffffff 30%, #cfe9ff 70%);
+       border-radius: 50%;
+       box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+       transition: 0.3s;
+   }
+
+   input:checked+.slider::before {
+       transform: translateX(23px);
+   }
+
+   .label-text-bold {
+       padding: 5px 20px;
+       box-shadow: 0 0px 5px #1e90ff;
+       color: #00b7ff;
+       border-radius: 3px;
+
+   }
+
+   /* table */
+
+   .headline {
+       width: 100%;
+       background: #4C5BA0;
+       border-radius: 3px;
+       border: 2px solid #717894;
+       display: flex;
+       padding-bottom: 5px;
+       text-align: center;
+   }
+
+   .headline img {
+       width: 25px;
+       height: 25px;
+       padding: 5px 5px 0 7px;
+
+   }
+
+   .headline p {
+       margin: 0;
+       flex-direction: column;
+       justify-content: center;
+   }
+
+   .headline-2 {
+       width: 100%;
+       background: #4C5BA0;
+       border-radius: 3px;
+       border: 2px solid #717894;
+       display: flex;
+       padding-bottom: 5px;
+       text-align: center;
+       margin-bottom: 10px;
+   }
+
+   .headline-2 img {
+       width: 29px;
+       height: 29px;
+       padding: 5px 5px 0 7px;
+
+   }
+
+   .headline-2 p {
+       margin: 0;
+       flex-direction: column;
+       justify-content: center;
+   }
+   .list-item {
+       width: 100%;
+       display: flex;
+       text-align: center;
+       justify-content: center;
+       align-items: center;
+       border-bottom: 1px dashed slategray;
+   }
+
+
+   .list-item img {
+       width: 20px;
+       height: 20px;
+   }
+
+   .img-item {
+       border-right: 1px dashed slategray;
+       width: 20%;
+       font-size: 14px;
+       color: #A7B1CF;
+
+   }
+
+   .text-list {
+       width: 40%;
+       display: flex;
+       text-align: start;
+       color: #A7B1CF;
+       font-size: 18px;
+       padding: 0;
+       margin: 0;
+   }
+
+   .text-list p {
+       width: 90%;
+   }
+
+
+
+@media (max-width: 786px) {
+
+       .container-list {
+       width: 80%;
+       overflow: hidden;
+   }
+
+    .title-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .duration {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .base {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px dashed slategray;
+        padding-bottom: 10px;
+    }
+
+    .display-row p {
+        padding: 5px 0 0 0;
+    }
+
+    .btn-size {
+        width: 100%;
+    }
+
+    .list-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .text-list {
+        width: 100%;
+        text-align: start;
+    }
+
+    .img-item {
+        width: 100%;
+        border-right: none;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .img-item img {
+        width: 22px;
+        height: 22px;
+    }
+
+      .headline img {
+       width: 25px;
+       height: 25px;
+       padding: 3px 3px 0 5px;
+   }
+}
+
+
+@media (max-width: 400px) {
+
+    .text-list p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .headline img,
+    .headline-2 img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .label-text-bold, .label-text {
+        font-size: 14px;
+    }
+
+    .slider {
+        zoom: 0.9;
+    }
+}
